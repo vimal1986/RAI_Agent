@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Confluence"
+  short_description: "Find architecture and domain documentation"
+  default_prompt: "Use $research-confluence to find relevant architecture and domain evidence."

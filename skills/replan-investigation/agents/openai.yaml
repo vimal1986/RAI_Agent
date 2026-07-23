@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replan Investigation"
+  short_description: "Revise failed or blocked investigation tasks"
+  default_prompt: "Use $replan-investigation to revise a failed or incomplete investigation plan."

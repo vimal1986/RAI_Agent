@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refine Requirement"
+  short_description: "Turn requests into testable user stories"
+  default_prompt: "Use $refine-requirement to refine this request into a testable user story."

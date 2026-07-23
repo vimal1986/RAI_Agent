@@ -1,0 +1,9 @@
+{
+  "title": "DEMO-1: Configurable webhook retry policy",
+  "uri": "https://jira.example/browse/DEMO-1",
+  "description": "Webhook delivery currently uses a fixed retry schedule. Customers need an account-level policy with safe defaults and backward compatibility.",
+  "excerpt": "The current retry schedule is fixed. Add account-level configuration while preserving existing behavior by default.",
+  "component": "webhooks",
+  "status": "Discovery"
+}
+

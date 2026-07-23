@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigate Jira"
+  short_description: "Collect attributable Jira engineering evidence"
+  default_prompt: "Use $investigate-jira to research related Jira work with citations."

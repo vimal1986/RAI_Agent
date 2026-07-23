@@ -1,0 +1,14 @@
+{
+  "title": "org/webhooks-service repository map",
+  "uri": "https://github.example/org/webhooks-service/tree/demo-sha",
+  "excerpt": "Likely impact: src/retry_policy.py, src/delivery.py, api/openapi.yaml, tests/test_delivery.py, and deployment/config.yaml.",
+  "ref": "demo-sha",
+  "files": [
+    "src/retry_policy.py",
+    "src/delivery.py",
+    "api/openapi.yaml",
+    "tests/test_delivery.py",
+    "deployment/config.yaml"
+  ]
+}
+

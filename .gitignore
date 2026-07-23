@@ -1,0 +1,12 @@
+.data/
+.env
+.pytest_cache/
+.ruff_cache/
+.streamlit/
+__pycache__/
+.agents/
+.codex/
+*.py[cod]
+.venv/
+dist/
+

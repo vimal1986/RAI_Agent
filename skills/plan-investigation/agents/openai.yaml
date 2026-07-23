@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Investigation"
+  short_description: "Create evidence-driven investigation plans"
+  default_prompt: "Use $plan-investigation to create a bounded engineering investigation plan."

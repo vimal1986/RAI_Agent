@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Agent Tasks"
+  short_description: "Check task completion and evidence coverage"
+  default_prompt: "Use $verify-agent-tasks to verify task outputs and evidence coverage."

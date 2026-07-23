@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate Technical Design"
+  short_description: "Validate design quality, safety, and tests"
+  default_prompt: "Use $validate-technical-design to validate evidence, safety, testing, and readiness."

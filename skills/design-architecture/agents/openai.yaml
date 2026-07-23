@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Architecture"
+  short_description: "Create evidence-backed technical designs"
+  default_prompt: "Use $design-architecture to create an implementation-ready technical design."

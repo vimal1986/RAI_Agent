@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Database Impact"
+  short_description: "Assess schemas, migrations, and rollback"
+  default_prompt: "Use $analyze-database-impact to assess read-only database and migration impact."

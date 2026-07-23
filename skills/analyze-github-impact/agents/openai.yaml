@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze GitHub Impact"
+  short_description: "Trace repository and file-level impact"
+  default_prompt: "Use $analyze-github-impact to identify repository, dependency, and test impact."
